@@ -4,6 +4,8 @@ True stereo VR for AI LIMIT. Both eyes are drawn from the same game tick, with n
 
 **Download:** see [Releases](../../releases).
 
+**More VR mods:** this mod and my others are listed on [UnflatVR](https://unflatvr.com/dev/scubasteve2365/).
+
 **Support:** this mod is free. If you enjoy it, you can [buy me a coffee](https://buymeacoffee.com/scubasteve2365).
 
 ## What you need
